@@ -1,0 +1,22 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#102B20"/>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="250" y="170" width="180" height="420" rx="90" fill="#F1E7C8"/>
+  <rect x="510" y="130" width="180" height="460" rx="90" fill="#F1E7C8"/>
+  <rect x="770" y="190" width="180" height="400" rx="90" fill="#F1E7C8"/>
+  <rect x="278" y="250" width="124" height="300" rx="62" fill="#D2879B"/>
+  <rect x="538" y="210" width="124" height="340" rx="62" fill="#79C96B"/>
+  <rect x="798" y="270" width="124" height="280" rx="62" fill="#F1D37E"/>
+  <path d="M340 170V102" stroke="#F3EAD4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M600 130V70" stroke="#F3EAD4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M860 190V118" stroke="#F3EAD4" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="600" cy="684" rx="430" ry="70" fill="#163827"/>
+  <ellipse cx="600" cy="684" rx="350" ry="42" fill="#0A2118"/>
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#174633"/>
+      <stop offset="1" stop-color="#081611"/>
+    </linearGradient>
+  </defs>
+</svg>
+

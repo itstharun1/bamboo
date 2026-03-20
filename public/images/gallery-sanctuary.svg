@@ -1,0 +1,20 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#0E291F"/>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <path d="M170 1060V460C170 298 302 166 464 166H436C598 166 730 298 730 460V1060H170Z" fill="#133828"/>
+  <path d="M250 1060V544C250 405 363 292 502 292H398C537 292 650 405 650 544V1060H250Z" fill="#F1E7C8"/>
+  <path d="M330 1060V624C330 529 407 452 502 452H398C493 452 570 529 570 624V1060H330Z" fill="#E5D39C"/>
+  <rect x="120" y="1040" width="660" height="60" rx="30" fill="#173C2D"/>
+  <ellipse cx="450" cy="920" rx="196" ry="74" fill="#173C2D"/>
+  <ellipse cx="450" cy="920" rx="144" ry="46" fill="#F3EAD4"/>
+  <ellipse cx="102" cy="954" rx="84" ry="134" fill="#153726"/>
+  <ellipse cx="798" cy="954" rx="84" ry="134" fill="#153726"/>
+  <path d="M116 864C66 822 38 754 42 684C118 718 154 768 160 842" fill="#74C468"/>
+  <path d="M784 864C834 822 862 754 858 684C782 718 746 768 740 842" fill="#74C468"/>
+  <defs>
+    <linearGradient id="bg" x1="450" y1="0" x2="450" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#194835"/>
+      <stop offset="1" stop-color="#081611"/>
+    </linearGradient>
+  </defs>
+</svg>
